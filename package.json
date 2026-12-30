@@ -1,0 +1,17 @@
+{
+  "name": "winter-frost-signal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ride a whale’s water jet to light twelve ice beacons. Hold to aim, release to leap, and stick the landing as the floes drift.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/frost-signal/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/frost-signal/bay.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py frost-signal"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
